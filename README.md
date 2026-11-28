@@ -4,11 +4,11 @@ Laboratorio #8 — Taller de Desarrollo de Aplicaciones con Machine Learning.
 
 **Aplicación desplegada:** https://audioprueba.vercel.app
 
-Panel web de control virtual por voz con Teachable Machine, TensorFlow.js 1.3.1 y Speech Commands 0.4.0. La inferencia se realiza en el navegador; no se envía audio a una API de reconocimiento.
+Panel web de control virtual por voz con Teachable Machine, TensorFlow.js 3.21.0 y Speech Commands 0.5.4. La inferencia se realiza en el navegador; no se envía audio a una API de reconocimiento.
 
 ## Ejecutar
 1. Abre el proyecto con Live Server en VS Code (localhost) o en un alojamiento HTTPS.
-2. Si los tres archivos exportados están en `my_audio_model/`, el panel los cargará automáticamente. Si no, selecciona **Cargar ZIP de Teachable Machine** y elige el ZIP original.
+2. Si los tres archivos exportados están en `my_audio_model/`, el panel los cargará automáticamente. Si no, selecciona **Cargar ZIP de Teachable Machine** y elige el ZIP original. El modelo y sus metadatos se cargan directamente en memoria, sin URL blob.
 3. Activa el micrófono y autoriza su uso. Pronuncia una palabra por vez, dejando un breve silencio entre comandos.
 4. Detén el micrófono al terminar.
 
