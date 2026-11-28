@@ -2,6 +2,8 @@
 
 Laboratorio #8 — Taller de Desarrollo de Aplicaciones con Machine Learning.
 
+**Aplicación desplegada:** https://audioprueba.vercel.app
+
 Panel web de control virtual por voz con Teachable Machine, TensorFlow.js 1.3.1 y Speech Commands 0.4.0. La inferencia se realiza en el navegador; no se envía audio a una API de reconocimiento.
 
 ## Ejecutar
