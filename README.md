@@ -18,7 +18,7 @@ Panel web de control virtual por voz con Teachable Machine, TensorFlow.js 3.21.0
 - apagar: iluminación virtual apagada.
 - alerta: indicador visual de alarma.
 
-Las probabilidades se muestran por clase. El foco empieza apagado. Se ignoran las predicciones durante la calibración inicial; se requiere detectar ruido de fondo o baja confianza antes de aceptar comandos. Solo se ejecuta la clase ganadora con confianza ≥ 80% en dos ventanas consecutivas. El silencio o una predicción inferior al umbral permite repetir una orden. El historial registra la hora y la confianza. No hay conexión a dispositivos físicos.
+Las probabilidades se muestran por clase. El foco empieza apagado. Se ignoran las predicciones durante la calibración inicial. Después, una sola predicción ganadora con confianza ≥ 80% activa el comando; una alerta persistente detectada durante la calibración se filtra hasta que cambie la predicción. El silencio o una predicción inferior al umbral permite repetir una orden. El historial registra la hora y la confianza. No hay conexión a dispositivos físicos.
 
 ## Archivos
 - `index.html`: interfaz, clasificación, controles e historial.
