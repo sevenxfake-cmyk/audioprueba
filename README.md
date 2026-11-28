@@ -8,7 +8,7 @@ Panel web de control virtual por voz con Teachable Machine, TensorFlow.js 3.21.0
 
 ## Ejecutar
 1. Abre el proyecto con Live Server en VS Code (localhost) o en un alojamiento HTTPS.
-2. Si los tres archivos exportados están en `my_audio_model/`, el panel los cargará automáticamente. Si no, selecciona **Cargar ZIP de Teachable Machine** una sola vez. El ZIP se conserva en IndexedDB en ese navegador y se restaura al regresar, salvo que se borren los datos del sitio.
+2. El modelo entrenado está incluido en `my_audio_model/` y se carga automáticamente. No es necesario descargar ni cargar un ZIP para usar la aplicación publicada.
 3. Activa el micrófono y autoriza su uso. Espera en silencio hasta que termine la calibración inicial y pronuncia una palabra por vez, dejando silencios entre comandos.
 4. Detén el micrófono al terminar.
 
@@ -22,7 +22,7 @@ Las probabilidades se muestran por clase. El foco empieza apagado. Se ignoran la
 
 ## Archivos
 - `index.html`: interfaz, clasificación, controles e historial.
-- `my_audio_model/model.json`, `metadata.json`, `weights.bin`: exportación actualizada de Teachable Machine. Arquitectura y metadatos ya publicados y verificados contra el ZIP original. Falta subir únicamente `weights.bin` (5 746 672 bytes, SHA-256 `9634d0eda3d9a4121454c19a68dc4a811adcf38dfcfda7ab5f39a7becb77f205`). Al publicarlo, la carga será automática en cualquier dispositivo; mientras tanto, usar el ZIP guardado localmente.
+- `my_audio_model/model.json`, `metadata.json`, `weights.bin`: exportación actualizada de Teachable Machine. Los tres archivos están publicados y sus hashes Git coinciden exactamente con el ZIP original. El modelo se carga automáticamente en cualquier dispositivo compatible.
 
 ## Verificación y evidencias
 Registrar capturas reales de: entrenamiento de las cuatro clases, foco encendido, foco apagado, alerta visual e historial. Probar también ruido de fondo, rechazo de baja confianza y detener micrófono. No confundir confianza por predicción con exactitud global: esta última requiere un conjunto de prueba independiente.
